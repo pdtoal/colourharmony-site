@@ -14,3 +14,6 @@ p, li { color: var(--ink); }
 a { color: #1C5FA8; }
 nav { margin-top: 48px; font-size: 15px; color: var(--muted); }
 nav a { margin-right: 18px; }
+.store { display: inline-block; background: #1F1F1F; color: #fff; text-decoration: none; font-weight: 600;
+         padding: 12px 22px; border-radius: 12px; }
+.store:hover { background: #000; }
